@@ -24,7 +24,7 @@ A relational database organizes data into tables.
 
 Example:
 
-    id name    phone              age
+    id name    phone              age 
   ---- ------- ---------------- -----
      1 Rahul   +91-9876543210      29
      2 Priya   09876543210         34
